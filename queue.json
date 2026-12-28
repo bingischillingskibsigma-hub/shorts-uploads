@@ -48,6 +48,29 @@
    "category_id": "1"
   },
   {
+   "key": "emu-war",
+   "video_url": "https://raw.githubusercontent.com/bingischillingskibsigma-hub/shorts-uploads/main/emu-war.mp4",
+   "title": "Australia Went To War With BIRDS… And Lost 🐦 (True Story) #shorts",
+   "description": "In 1932, Australia sent soldiers with machine guns to stop 20,000 emus. The emus won. Yes, this really happened.\n\n#history #weirdhistory #emuwar",
+   "tags": [
+    "emu war",
+    "great emu war",
+    "australia emu war",
+    "1932",
+    "weird history",
+    "true story",
+    "funny history",
+    "history facts",
+    "animated history",
+    "history shorts",
+    "australia history",
+    "strange history",
+    "weird facts"
+   ],
+   "made_for_kids": false,
+   "category_id": "1"
+  },
+  {
    "key": "la-lechuza",
    "video_url": "https://raw.githubusercontent.com/bingischillingskibsigma-hub/shorts-uploads/main/la-lechuza.mp4",
    "title": "3 AM. A Baby Is Crying Outside. Don’t Open The Door 🦉 La Lechuza #shorts",
@@ -89,6 +112,28 @@
     "kentucky history",
     "weird facts",
     "vultures"
+   ],
+   "made_for_kids": false,
+   "category_id": "1"
+  },
+  {
+   "key": "napoleon-rabbits",
+   "video_url": "https://raw.githubusercontent.com/bingischillingskibsigma-hub/shorts-uploads/main/napoleon-rabbits.mp4",
+   "title": "Napoleon Got Attacked By 1,000 Rabbits 🐰 #shorts",
+   "description": "In 1807, Napoleon went on a rabbit hunt. The rabbits had other plans. One of his own generals wrote it down, though some people think he made it up to embarrass a rival.\n\n#history #weirdhistory #napoleon",
+   "tags": [
+    "napoleon",
+    "napoleon rabbits",
+    "napoleon attacked by rabbits",
+    "weird history",
+    "funny history",
+    "history facts",
+    "french history",
+    "animated history",
+    "history shorts",
+    "strange history",
+    "waterloo",
+    "weird facts"
    ],
    "made_for_kids": false,
    "category_id": "1"
@@ -341,14 +386,14 @@
  ],
  "tiktok": [
   {
-   "key": "sky-caught-fire",
-   "video_url": "https://raw.githubusercontent.com/bingischillingskibsigma-hub/shorts-uploads/main/sky-caught-fire.mp4",
-   "caption": "In 1859 the sky caught fire and machines ran with no power 😳 #history #historytok #weirdhistory #space #storytime"
+   "key": "emu-war",
+   "video_url": "https://raw.githubusercontent.com/bingischillingskibsigma-hub/shorts-uploads/main/emu-war.mp4",
+   "caption": "Australia went to war with birds… and lost 🐦 #history #historytok #weirdhistory #emuwar #funnyhistory"
   },
   {
-   "key": "sun-went-out",
-   "video_url": "https://raw.githubusercontent.com/bingischillingskibsigma-hub/shorts-uploads/main/sun-went-out.mp4",
-   "caption": "The worst year to be alive wasn’t 2020. It was 536 🌑 #history #historytok #weirdhistory #536ad #storytime"
+   "key": "napoleon-rabbits",
+   "video_url": "https://raw.githubusercontent.com/bingischillingskibsigma-hub/shorts-uploads/main/napoleon-rabbits.mp4",
+   "caption": "The day Napoleon got attacked by 1,000 rabbits 🐰 #history #historytok #weirdhistory #napoleon #funnyhistory"
   }
  ]
 }
